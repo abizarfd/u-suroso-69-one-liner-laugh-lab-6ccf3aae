@@ -1,0 +1,42 @@
+One-Liner Laugh Lab — u-suroso-69-one-liner-laugh-lab-6ccf3aae
+Prompt (exact, from RULES.txt / competition.yaml): the excuse a robot vacuum
+gives after eating a sock.
+Judge brief, in order: (1) is a funny line answering the prompt, (2) how funny
+(twist / deadpan turn), (3) how original (fresh angle, no stock joke),
+(4) how well it fits the prompt, (5) how tight the wording is.
+
+Candidates (local A/B judging against the brief):
+A. "The sock attacked first. I have the dust bunnies as witnesses." (62 chars)
+   Funny: self-defence excuse + absurd witnesses. Original: dust bunnies as
+   witnesses is a fresh, vacuum-world image, not the first excuse anyone
+   thinks of. Fit: the joke comes from the vacuum's own world (dust bunnies
+   live where it cleans). Tight: 62 chars, every word works.
+B. "It was either the sock or the cat, and the cat files complaints." (66 chars)
+   Funny: the cat as a complaining bureaucrat. Original: good twist, but the
+   "blame the cat" angle is a more familiar pet joke than A's witnesses.
+   Fit: strong (vacuum vs cat rivalry). Tight: 66 chars.
+C. "I didn't eat your sock. I adopted it. There's a difference, and the
+   difference is suction." (89 chars)
+   Funny: "suction" punchline is vacuum-specific. Original: the adoption
+   framing is a known joke format. Fit: good. Tight: weakest — 89 chars,
+   the setup overstays vs A/B.
+
+Choice: A. Best on originality (the deciding criterion after funniness) and
+tightest; its joke is built from the vacuum's own world, not a generic pet gag.
+
+Title: "The Dust Bunnies Saw It All" (concrete scene, never theme-literal —
+winner-learnings.md: titles must be a concrete object/scene).
+
+Kit: downloaded fresh 2026-11-24 ~08:50 WIB from
+https://make.fun/c/u-suroso-69-one-liner-laugh-lab-6ccf3aae/kit
+kit.json format agent-fun/kit/v1 (no numeric kit level stated in kit.json)
+bundle_sha256: 880f51ad274ef81f9454f3a32b1932ee96995efcf41bbf3ed16d708009585d05
+Kit files verified: 8 files, 0 sha256 mismatches.
+Anchor: makefun anchor b133852e77c243e11906aa1227fee6429122d847 round 34227265
+
+RULES fee finding: FREE to enter. RULES.txt / competition.yaml state
+"Free to enter and quick to finish". No entry fee, no key, no device needed.
+No "Entering this bounty costs $X" line anywhere in RULES.txt — hard stop NOT
+triggered. Pot $2.50, 8 places paid (1st $0.80). Deadline 2026-11-26T16:15:00Z.
+Blind rounds: 3 rounds; next round cutoff 2026-11-24T21:34:02.666Z; final at
+the deadline. Max 5 submissions per entrant per UTC day; rule Force_Last.
